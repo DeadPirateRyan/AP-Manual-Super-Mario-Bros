@@ -1,0 +1,30 @@
+[
+  {
+    "count": "15",
+    "name": "Progressive World",
+    "category": [
+      "Progression"
+    ],
+    "progression": true
+  },
+  {
+    "count": "3",
+    "name": "Progressive Power Up",
+    "category": [
+      "Power Ups"
+    ],
+    "useful": true
+  },
+  {
+    "count": "10",
+    "name": "200 Points",
+    "category": [],
+    "filler": true
+  },
+  {
+    "count": "1",
+    "name": "The Princess",
+    "category": [],
+    "progression": true
+  }
+]

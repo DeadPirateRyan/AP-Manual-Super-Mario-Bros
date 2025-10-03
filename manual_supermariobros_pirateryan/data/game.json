@@ -1,0 +1,7 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.game.schema.json",
+  "game": "SuperMarioBros",
+  "creator": "PirateRyan",
+  "filler_item_name": "Coin",
+  "starting_items": []
+}
